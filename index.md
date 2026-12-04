@@ -21,7 +21,7 @@ title: "Hi, I'm Gianpi"
 
 I'm currently an AI Research Engineer. But I have been many more things in the past. Give me 6 months and some motivation and I will learn anything.
 
-Throughout my journey, I’ve been fortunate to learn from numerous mentors who have shaped not only my technical abilities but also my way of thinking. I hope to share what I've learned with others.
+Throughout my journey, I’ve been fortunate to meet numerous mentors who have shaped not only my technical abilities but also my way of thinking. I hope to share what I've learned with others.
 
 Feel free to browse [my blog posts]({{ '/writing/' | relative_url }}) to learn more.
 
