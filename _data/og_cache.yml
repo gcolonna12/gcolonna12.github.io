@@ -111,3 +111,10 @@ cards:
     image: "/assets/og/dotfiles.png"
     domain: "dev.to"
     author: "Gianpi Colonna"
+
+  "https://medium.com/expedia-group-tech/the-quiet-tax-on-machine-learning-teams-43d71bd539c7":
+    title: "The Quiet Tax on Machine Learning Teams"
+    description: "Building a CLI to standardise model delivery at Expedia Group"
+    image: "/assets/og/quiet-tax-ml-teams.webp"
+    domain: "medium.com"
+    author: "Gianpi Colonna"
