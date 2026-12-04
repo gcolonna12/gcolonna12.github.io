@@ -390,7 +390,8 @@ document.addEventListener('DOMContentLoaded', function () {
         var image = overrideImage ||
                     (meta && (meta.image && (meta.image.url || meta.image))) ||
                     (meta && meta.data && meta.data.image && (meta.data.image.url || meta.data.image));
-        var domain = (function(u){ try { return new URL(u).hostname.replace(/^www\./,''); } catch(e) { return ''; } })(url);
+        var domain = (meta && meta.domain) ||
+                     (function(u){ try { return new URL(u).hostname.replace(/^www\./,''); } catch(e) { return ''; } })(url);
         var author = overrideAuthor || (meta && (meta.author || (meta.data && meta.data.author))) || '';
         var displayTags = (tags || []).map(function(t){ return t; });
         var storeTags = displayTags.map(function(t){ return t; });
@@ -463,6 +464,7 @@ document.addEventListener('DOMContentLoaded', function () {
             description: cached.description,
             image: cached.image,
             author: cached.author,
+            domain: cached.domain,
             data: {
               title: cached.title,
               description: cached.description,
