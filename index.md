@@ -19,15 +19,11 @@ title: "Hi, I'm Gianpi"
 
 </style>
 
-I'm a Machine Learning Engineer.
+I'm currently an AI Research Engineer. But I have been many more things in the past. Give me 6 months and some motivation and I will learn anything.
 
-At [Expedia Group](https://expediagroup.com/), I work in the Revenue Optimisation team. 
-
-My work in the team has spanned designing and deploying high-performance machine learning models, building robust data architectures to process petabyte-scale datasets, and delivering real-time systems capable of serving billions of requests with millisecond latency — all within the realms of pricing, recommendation, and fraud detection. I enjoy owning projects from the initial proof-of-concept all the way to production monitoring.
-
-Throughout my journey, I’ve been fortunate to learn from numerous mentors who have shaped not only my technical abilities but also my way of thinking. I hope to share what I've learned with others. 
+Throughout my journey, I’ve been fortunate to learn from numerous mentors who have shaped not only my technical abilities but also my way of thinking. I hope to share what I've learned with others.
 
 Feel free to browse [my blog posts]({{ '/writing/' | relative_url }}) to learn more.
 
-[Contact](https://www.linkedin.com/in/gianpi-colonna) 
+[Contact](https://www.linkedin.com/in/gianpi-colonna)
 
