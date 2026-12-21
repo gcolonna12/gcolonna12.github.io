@@ -118,3 +118,10 @@ cards:
     image: "/assets/og/quiet-tax-ml-teams.webp"
     domain: "EG Tech Blog"
     author: "Gianpi Colonna"
+
+  "https://medium.com/@gianpiero.colonna/friedrich-nietzsche-a-brief-overview-fa9736b2315c":
+    title: "Friedrich Nietzsche — A Brief Overview"
+    description: "“I am not a man, I am dynamite.”"
+    image: "/assets/og/nietzsche.jpg"
+    domain: "medium.com"
+    author: "Gianpi Colonna"

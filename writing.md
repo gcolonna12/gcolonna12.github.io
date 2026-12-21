@@ -4,6 +4,8 @@ title: Writing
 permalink: /writing/
 ---
 
+[Friedrich Nietzsche — A Brief Overview](https://medium.com/@gianpiero.colonna/friedrich-nietzsche-a-brief-overview-fa9736b2315c){:.og-embed data-tags="Philosophy" data-date="Dec 2026" data-category="Article"}
+
 [The Quiet Tax on Machine Learning Teams](https://medium.com/expedia-group-tech/the-quiet-tax-on-machine-learning-teams-43d71bd539c7){:.og-embed data-tags="AI & ML" data-date="Oct 2026" data-category="Article"}
 
 [Saint Augustine and Saint Thomas Aquinas — A Brief Overview](https://medium.com/@gianpiero.colonna/saint-augustine-and-saint-thomas-aquinas-a-brief-overview-e1aa3bc72627){:.og-embed data-tags="Philosophy" data-date="Jul 2026" data-category="Article"}
